@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/sadamushasri22-maker/leetcode/tree/master/0202-happy-number) |
+| [0509-fibonacci-number](https://github.com/sadamushasri22-maker/leetcode/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/sadamushasri22-maker/leetcode/tree/master/0779-k-th-symbol-in-grammar) |
 ## Sliding Window
 |  |
@@ -81,5 +82,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0509-fibonacci-number](https://github.com/sadamushasri22-maker/leetcode/tree/master/0509-fibonacci-number) |
 | [0779-k-th-symbol-in-grammar](https://github.com/sadamushasri22-maker/leetcode/tree/master/0779-k-th-symbol-in-grammar) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/sadamushasri22-maker/leetcode/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/sadamushasri22-maker/leetcode/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
