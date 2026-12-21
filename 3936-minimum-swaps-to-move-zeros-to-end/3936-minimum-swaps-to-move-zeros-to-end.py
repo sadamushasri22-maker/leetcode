@@ -11,8 +11,9 @@ class Solution:
         right -= 1
       else:
         nums[left], nums[right] = nums[right], nums[left]
-        c += 1
+        
         left += 1
         right -= 1
+        c += 1
 
     return c
