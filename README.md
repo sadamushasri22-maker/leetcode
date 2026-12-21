@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/sadamushasri22-maker/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0881-boats-to-save-people](https://github.com/sadamushasri22-maker/leetcode/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/sadamushasri22-maker/leetcode/tree/master/0977-squares-of-a-sorted-array) |
+| [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/sadamushasri22-maker/leetcode/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Array
 |  |
 | ------- |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/sadamushasri22-maker/leetcode/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1470-shuffle-the-array](https://github.com/sadamushasri22-maker/leetcode/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/sadamushasri22-maker/leetcode/tree/master/1929-concatenation-of-array) |
+| [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/sadamushasri22-maker/leetcode/tree/master/3936-minimum-swaps-to-move-zeros-to-end) |
 ## Binary Search
 |  |
 | ------- |
