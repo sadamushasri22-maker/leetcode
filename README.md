@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/sadamushasri22-maker/leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0881-boats-to-save-people](https://github.com/sadamushasri22-maker/leetcode/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/sadamushasri22-maker/leetcode/tree/master/0977-squares-of-a-sorted-array) |
+| [1094-car-pooling](https://github.com/sadamushasri22-maker/leetcode/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/sadamushasri22-maker/leetcode/tree/master/1109-corporate-flight-bookings) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/sadamushasri22-maker/leetcode/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1470-shuffle-the-array](https://github.com/sadamushasri22-maker/leetcode/tree/master/1470-shuffle-the-array) |
@@ -64,9 +65,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0350-intersection-of-two-arrays-ii](https://github.com/sadamushasri22-maker/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0881-boats-to-save-people](https://github.com/sadamushasri22-maker/leetcode/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/sadamushasri22-maker/leetcode/tree/master/0977-squares-of-a-sorted-array) |
+| [1094-car-pooling](https://github.com/sadamushasri22-maker/leetcode/tree/master/1094-car-pooling) |
 ## Simulation
 |  |
 | ------- |
+| [1094-car-pooling](https://github.com/sadamushasri22-maker/leetcode/tree/master/1094-car-pooling) |
 | [1929-concatenation-of-array](https://github.com/sadamushasri22-maker/leetcode/tree/master/1929-concatenation-of-array) |
 ## Hash Table
 |  |
@@ -105,5 +108,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [1094-car-pooling](https://github.com/sadamushasri22-maker/leetcode/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/sadamushasri22-maker/leetcode/tree/master/1109-corporate-flight-bookings) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1094-car-pooling](https://github.com/sadamushasri22-maker/leetcode/tree/master/1094-car-pooling) |
 <!---LeetCode Topics End-->
