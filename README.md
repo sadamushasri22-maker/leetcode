@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/sadamushasri22-maker/leetcode/tree/master/0344-reverse-string) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/sadamushasri22-maker/leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1544-make-the-string-great](https://github.com/sadamushasri22-maker/leetcode/tree/master/1544-make-the-string-great) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sadamushasri22-maker/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 ## Stack
 |  |
 | ------- |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0202-happy-number](https://github.com/sadamushasri22-maker/leetcode/tree/master/0202-happy-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sadamushasri22-maker/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [1796-second-largest-digit-in-a-string](https://github.com/sadamushasri22-maker/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 ## Math
 |  |
 | ------- |
